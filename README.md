@@ -1,4 +1,4 @@
-# Windows Activation Tool Download for Windows 10/11 — Setup Guide
+# Windows Activation Tool Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,7 +52,7 @@ More Windows package notes: [bytevexa.pro](https://bytevexa.pro/windows-activati
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Windows Activation Tool Windows UI — wat-home.jpg](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-home.jpg)
+![Windows Activation Tool Windows UI — wat-home.jpg](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-download/main/docs/images/wat-home.jpg)
 
 *Windows Activation Tool interface screenshot (wat-home.jpg).*
 
@@ -80,8 +80,8 @@ Activation ultimately depends on Microsoft licensing services and your product k
 ## Useful Links
 
 - ⬇ **[Windows Activation Tool download (this site)](https://bytevexa.pro/windows-activation-tool/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://pwvqollr.github.io/windows-activation-tool-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/pwvqollr/windows-activation-tool-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://pwvqollr.github.io/windows-activation-tool-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/pwvqollr/windows-activation-tool-download)** — This documentation repository
 
 ## Disclaimer
 
