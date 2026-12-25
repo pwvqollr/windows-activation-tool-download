@@ -9,7 +9,7 @@ Searching for a **Windows Activation Tool download**? This guide explains a Wind
 Keywords such as **windows activation tool download**, **windows activation tool**, and **activation tool download** often mean people want a clear Windows path—not a piracy walkthrough. Prefer legitimate retail / OEM / org licensing.
 
 <p align="center">
-  <a href="https://bytevexa.pro/windows-activation-tool/">
+  <a href="https://support.microsoft.com/en-us/windows/activation/activate-windows">
     <img src="https://img.shields.io/badge/DOWNLOAD-Windows_Activation_Tool-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="windows activation tool download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ Keywords such as **windows activation tool download**, **windows activation tool
 3. Launch the tool and review the status it reports.
 4. Cross-check with Settings → System → Activation before changing anything.
 
-More Windows package notes: [bytevexa.pro](https://bytevexa.pro/windows-activation-tool/).
+More Windows package notes: [Activate Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows).
 
 ## What it does
 
@@ -79,7 +79,7 @@ Activation ultimately depends on Microsoft licensing services and your product k
 
 ## Useful Links
 
-- ⬇ **[Windows Activation Tool download (this site)](https://bytevexa.pro/windows-activation-tool/)** — Windows package + setup notes
+- ⬇ **[Windows Activation Tool download (official)](https://support.microsoft.com/en-us/windows/activation/activate-windows)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://pwvqollr.github.io/windows-activation-tool-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/pwvqollr/windows-activation-tool-download)** — This documentation repository
 
